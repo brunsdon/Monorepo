@@ -1,0 +1,8 @@
+
+Mono Repo
+
+https://turborepo.com/
+
+
+update README.md to be a tutorial on monorepo including optional use of turborepo. Where appropriate include examples that include ReactJS, Storybook, Azure DevOps Pipeline and consider the audience an experienced front-end developer who is new to monorepo concept. Please focus on monorepo that is created by merging multiple front-ends that are static.
+
